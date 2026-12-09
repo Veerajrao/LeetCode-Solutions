@@ -48,4 +48,5 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0176-second-highest-salary](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0176-second-highest-salary/) | Medium |
+| [1757-recyclable-and-low-fat-products](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
