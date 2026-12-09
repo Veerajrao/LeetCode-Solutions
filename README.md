@@ -25,7 +25,7 @@
 
 <div align="center">
   <!-- IMPORTANT: Replace YOUR_LEETCODE_USERNAME below with your actual LeetCode profile username -->
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=tokyonight&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+<img src="https://leetcard.jacoblin.cool/Veerajrao?theme=tokyonight&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
 </div>
 
 ---
