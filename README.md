@@ -1,12 +1,14 @@
-<!-- Animated Wave Header -->
+<!-- Clean Banner & Badges -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=210&section=header&text=LeetCode%20Solutions&fontSize=46&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Data%20Structures%2C%20Algorithms%20%26%20SQL%20Mastery%20Archive&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://img.shields.io/badge/LEETCODE%20SOLUTIONS-DATA%20STRUCTURES%2C%20ALGORITHMS%20%26%20SQL-1a1b26?style=for-the-badge&labelColor=7aa2f7&color=1a1b26" width="100%" />
 </div>
+
+<br/>
 
 <!-- Dynamic Typing Subtitle & Repo Badges -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Automated+via+LeetHub+%26+GitHub+Actions+%E2%9A%A1;C%2B%2B+Data+Structures+%26+Algorithms+%F0%9F%9A%80;SQL+Queries+%26+Database+Optimization+%F0%9F%97%84%EF%B8%8F;Consistent+Daily+Problem+Solving+%F0%9F%94%A5" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=750&lines=Automated+via+LeetHub+%26+GitHub+Actions+%E2%9A%A1;C%2B%2B+Data+Structures+%26+Algorithms+%F0%9F%9A%80;SQL+Queries+%26+Database+Optimization+%F0%9F%97%84%EF%B8%8F;Consistent+Daily+Problem+Solving+%F0%9F%94%A5" alt="Typing SVG" />
   </a>
 
   <p>
@@ -19,17 +21,11 @@
 
 ---
 
-## 📊 Live LeetCode & Repository Telemetry
+## 📊 Live LeetCode Progress
 
 <div align="center">
-  <!-- Replace YOUR_LEETCODE_USERNAME with your LeetCode username -->
+  <!-- IMPORTANT: Replace YOUR_LEETCODE_USERNAME below with your actual LeetCode profile username -->
   <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=tokyonight&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Veerajrao&repo=LeetCode-Solutions&theme=tokyonight&hide_border=true&title_color=7aa2f7&icon_color=bb9af7" alt="Repo Card" />
 </div>
 
 ---
