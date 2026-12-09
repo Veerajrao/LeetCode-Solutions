@@ -1,0 +1,41 @@
+name: Organize LeetHub Folders
+
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  sort-solutions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Move problem folders into DSA-CPP or DSA-SQL
+        run: |
+          mkdir -p DSA-CPP DSA-SQL
+          MOVED=0
+
+          for dir in [0-9]*/; do
+            [ -d "$dir" ] || continue
+            FOLDER_NAME="${dir%/}"
+
+            if ls "$dir"*.sql 1> /dev/null 2>&1; then
+              rm -rf "DSA-SQL/$FOLDER_NAME"
+              git mv "$FOLDER_NAME" "DSA-SQL/"
+              MOVED=1
+            elif ls "$dir"*.cpp 1> /dev/null 2>&1; then
+              rm -rf "DSA-CPP/$FOLDER_NAME"
+              git mv "$FOLDER_NAME" "DSA-CPP/"
+              MOVED=1
+            fi
+          done
+
+          if [ "$MOVED" -eq 1 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git commit -m "Auto-sort LeetHub solutions into DSA-CPP / DSA-SQL"
+            git push
+          fi
