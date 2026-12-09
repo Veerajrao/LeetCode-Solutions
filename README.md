@@ -41,3 +41,11 @@ LeetCode-Solutions/
 ├── 📂 DSA-CPP/                   # C++ Data Structures & Algorithms + Topic Index
 │   └── 📄 README.md              # Curated C++ problem index by pattern
 └── 📂 DSA-SQL/                   # Relational Database & SQL Query Solutions
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0176-second-highest-salary](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0176-second-highest-salary/) | Medium |
+<!---LeetCode Topics End-->
