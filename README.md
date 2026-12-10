@@ -48,6 +48,7 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0176-second-highest-salary](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0176-second-highest-salary/) | Medium |
+| [0585-investments-in-2016](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0585-investments-in-2016/) | Medium |
 | [1757-recyclable-and-low-fat-products](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## Array
 | Problem Name | Difficulty |
