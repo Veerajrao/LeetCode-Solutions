@@ -55,6 +55,7 @@ LeetCode-Solutions/
 | [1148-article-views-i](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1148-article-views-i/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [1683-invalid-tweets](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1683-invalid-tweets/) | Easy |
+| [1729-find-followers-count](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1729-find-followers-count/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 | [1873-calculate-special-bonus](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1873-calculate-special-bonus/) | Easy |
 ## Array
