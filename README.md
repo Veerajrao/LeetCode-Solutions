@@ -53,6 +53,7 @@ LeetCode-Solutions/
 | [0596-classes-with-at-least-5-students](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0627-swap-sex-of-employees/) | Easy |
 | [1148-article-views-i](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1148-article-views-i/) | Easy |
+| [1527-patients-with-a-condition](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1527-patients-with-a-condition/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [1683-invalid-tweets](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1683-invalid-tweets/) | Easy |
 | [1729-find-followers-count](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1729-find-followers-count/) | Easy |
