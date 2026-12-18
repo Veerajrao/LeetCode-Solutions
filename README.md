@@ -55,6 +55,7 @@ LeetCode-Solutions/
 | [0619-biggest-single-number](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0619-biggest-single-number/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0627-swap-sex-of-employees/) | Easy |
 | [1045-customers-who-bought-all-products](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1045-customers-who-bought-all-products/) | Medium |
+| [1141-user-activity-for-the-past-30-days-i](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
 | [1148-article-views-i](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1148-article-views-i/) | Easy |
 | [1527-patients-with-a-condition](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1527-patients-with-a-condition/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1667-fix-names-in-a-table/) | Easy |
