@@ -64,6 +64,7 @@ LeetCode-Solutions/
 | [1193-monthly-transactions-i](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1211-queries-quality-and-percentage](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1211-queries-quality-and-percentage/) | Easy |
 | [1341-movie-rating](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1341-movie-rating/) | Medium |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1527-patients-with-a-condition](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1527-patients-with-a-condition/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [1683-invalid-tweets](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1683-invalid-tweets/) | Easy |
