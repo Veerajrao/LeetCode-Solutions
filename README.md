@@ -77,11 +77,13 @@ LeetCode-Solutions/
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
