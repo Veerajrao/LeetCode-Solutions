@@ -81,12 +81,14 @@ LeetCode-Solutions/
 | [0219-contains-duplicate-ii](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,4 +105,12 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 <!---LeetCode Topics End-->
