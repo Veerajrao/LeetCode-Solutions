@@ -1,16 +1,18 @@
 class Solution {
 public:
     vector<int> smallerNumbersThanCurrent(vector<int>& nums) {
+        vector<int> sortedVect=nums;
         vector<int> ans;
+        sort(sortedVect.begin(),sortedVect.end());
         unordered_map<int,int> mp;
-        for(int i=0;i<nums.size();i++){
-            int count=0;
-            for(int j=0;j<nums.size();j++){
-                if(nums[j]<nums[i]){
-                    count++;
-                }
+        for(int i=0;i<sortedVect.size();i++){
+            if(mp.find(sortedVect[i])!=mp.end()){
+                continue;
             }
-            ans.push_back(count);
+            mp.insert({sortedVect[i],i});
+        }
+        for(int x:nums){
+            ans.push_back(mp[x]);
         }
         return ans;
     }
