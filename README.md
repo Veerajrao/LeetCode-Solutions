@@ -62,6 +62,7 @@ LeetCode-Solutions/
 | [1045-customers-who-bought-all-products](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1068-product-sales-analysis-i](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1070-product-sales-analysis-iii](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1070-product-sales-analysis-iii/) | Medium |
+| [1075-project-employees-i](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1075-project-employees-i/) | Easy |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
 | [1148-article-views-i](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1148-article-views-i/) | Easy |
 | [1193-monthly-transactions-i](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1193-monthly-transactions-i/) | Medium |
