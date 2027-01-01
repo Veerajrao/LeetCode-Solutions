@@ -80,6 +80,7 @@ LeetCode-Solutions/
 | [1729-find-followers-count](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1729-find-followers-count/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 | [1873-calculate-special-bonus](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1873-calculate-special-bonus/) | Easy |
+| [1907-count-salary-categories](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1907-count-salary-categories/) | Medium |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Veerajrao/LeetCode-Solutions/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 ## Array
 | Problem Name | Difficulty |
